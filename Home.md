@@ -5,17 +5,25 @@ Team
 
 
 John Kim (kim19 at usc dot edu)
+
 Justin Lei (justinyl at usc dot edu)
+
 Matthew Michihara (michihar at usc dot edu)
+
 James Myoung (jkmyoung at usc dot edu)
+
 Benjamin Walker (bwwalker at usc dot edu)
+
 Michael Wei (weim at usc dot edu)
+
 General Overview
+
 The Binary Input for GNOME Caribou (BIFGC) (or Double Dragons) project is intended to combine binary input interface with a morse code functionality. Unlike a usual On-screen keyboard where a user is expected to mouse over the keys and click them, BIFGC allows a user to type all 26 alphabetic characters, numbers 0-9, punctuation marks and even allows for caps lock, character deletion and newline insertion with the use of only two keys. It accomplishes this by allowing the user to instead input dots (·) and dashes (—) as one would in morse code, except with two specified dot and dash buttons. The user is able to select and type their specified key after they are finished "signaling" by simultaneously pressing both buttons. The user is further helped with the visual aid of a simplified morse-code decision tree as shown here, as well as a color-coded keyboard that informs the user of whether a dot or a dash is required to eventually get to a certain character.
 
 
 
 How to Use this Program
+
 Usually when Caribou is used, it is evoked from the command line by the following:
 
 python Caribou.py
@@ -37,19 +45,22 @@ Caribou uses the GTK+ toolkit which allows a user to create "graphical user inte
 
 Our project uses preexisting keyboard listeners already used in Caribou. We added mappings to the left Ctrl key and the Super key (the Windows or Apple key) to simulate choosing between a dot or dash in morse code.
 
-
-
 Keyboard without mini-tree
-
-
 
 Building off of the pre-existing Caribou keyboard, we added an automatic color-coding feature that helps illustrate to the user what they must type in order to get to a letter. This is implemented with GTK+'s color options for GUI components. As the user enters dots and dashes, the keyboard's coloring changes in the following manner:
 
 The Green key represents the current character you're at in the decision tree. If the user presses both buttons at this time, this character will be written to the target output.
+
 Blue keys represent the characters that require at least another dot input to get to.
+
 Red keys represent the characters that require at least another dash input to get to.
+
 Gray keys represent the characters already passed by in the decision tree and cannot be typed until the user inputs their next character.
+
 Future Improvements
+
 Replace On-screen keyboard with a larger, more detailed decision tree.
+
 Add support for displaying numbers, punctuation marks, and various other special characters along with the alphabetic keyboard.
+
 Add support for non-English keyboard layouts.
